@@ -1,0 +1,10 @@
+# Copy to config.toml and set the locations of the data.
+# Model runs: contains daex12 (buoy experiment) and daex19 (satellite experiment).
+runs_dir = "/path/to/runs"
+# Folder with the sensitivity scores rmse_list_*.csv.
+sensitivity_dir = "/path/to/sensitivity"
+# Folder with the CMEMS altimetry, one subfolder per satellite (al, c2, cfo, h2b, jason3, sa, sentinel3a, sentinel3b).
+altimetry_dir = "/path/to/cmems_altimetry"
+output_dir = "output"
+# Font file used for the figures (Helvetica); optional.
+# font_file = "/path/to/Helvetica.ttf"

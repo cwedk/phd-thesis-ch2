@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the article below, on which chapter 2 is based.
+title: "thesis-ch2-code: figures of chapter 2 of the dissertation of C.W.E. de Korte"
+type: software
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: de Korte
+    given-names: C.W.E.
+    affiliation: Delft University of Technology, Deltares
+  - family-names: Verlaan
+    given-names: M.
+    affiliation: Delft University of Technology, Deltares
+  - family-names: Heemink
+    given-names: A. W.
+    affiliation: Delft University of Technology
+preferred-citation:
+  type: article
+  title: "A wave data assimilation system for the North Sea based on Ensemble Kalman Filtering and the potential of satellite altimetry"
+  authors:
+    - family-names: de Korte
+      given-names: C.W.E.
+    - family-names: Verlaan
+      given-names: M.
+    - family-names: Heemink
+      given-names: A. W.
+  journal: Ocean Modelling
+  volume: 197
+  start: 102586
+  year: 2025
+  doi: 10.1016/j.ocemod.2025.102586
