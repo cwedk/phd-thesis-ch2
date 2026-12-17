@@ -5,10 +5,6 @@ Code for the figures of chapter 2 of the dissertation of C.W.E. de Korte
 
 > de Korte et al. (2025), Ocean Modelling 197:102586, https://doi.org/10.1016/j.ocemod.2025.102586
 
-The code for the figures of that article is in a separate repository,
-paper1-code. This repository draws the same analysis in the layout and colours
-of the dissertation.
-
 Each figure of the chapter is drawn by one script in `figures/`. Figure 2.1 is
 a schematic and has no code. The input is the output of the two identical-twin
 experiments (buoy experiment, satellite experiment), the saved scores of the
